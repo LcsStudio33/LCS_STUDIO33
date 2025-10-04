@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LCS Studio – Réservations & CGV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 text-black antialiased">
+    <!-- Header -->
+    <header
+      class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between text-black"
+    >
+      <div class="flex items-center gap-3">
+        <img
+          src="zzzzzzzz.png"
+          alt="Logo LCS Studio"
+          class="w-20 h-20 object-contain bg-white rounded-full p-1 shadow-md"
+        />
+        <div>
+          <h1 class="text-xl font-bold tracking-wide">LCS STUDIO</h1>
+          <p class="text-sm text-gray-700">Photographie • Studio • Création</p>
+        </div>
+      </div>
+      <nav class="flex gap-6 text-sm font-medium">
+        <a href="#home" class="hover:text-indigo-600">Accueil</a>
+        <a href="#pricing" class="hover:text-indigo-600">Tarifs</a>
+        <a href="#reservation" class="hover:text-indigo-600">Réservations</a>
+        <a href="#avis" class="hover:text-indigo-600">Avis Clients</a>
+        <a href="#cgv" class="hover:text-indigo-600">CGV</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section
+      id="home"
+      class="bg-gradient-to-r from-blue-600 via-white to-red-600 py-20 text-center"
+    >
+      <h2 class="text-4xl md:text-5xl font-bold drop-shadow">
+        Bienvenue chez LCS Studio 🇫🇷
+      </h2>
+      <p class="mt-4 text-lg max-w-2xl mx-auto drop-shadow">
+        Votre studio photo et retouche spécialisé pour immortaliser vos
+        meilleurs moments en RP et sur vos serveurs.
+      </p>
+      <a
+        href="#reservation"
+        class="mt-6 inline-block px-6 py-3 bg-black text-white rounded-lg font-medium shadow-lg hover:bg-gray-800"
+        >Réserver maintenant</a
+      >
+    </section>
+
+    <!-- Tarifs -->
+    <section id="pricing" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold">📸 Grille Tarifaire</h2>
+      <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+          <div class="text-sm font-medium">Shooting Photo</div>
+          <div class="mt-4 text-3xl font-extrabold">5€</div>
+          <div class="mt-2 text-sm">3 à 7 photos retouchées</div>
+        </div>
+        <div class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+          <div class="text-sm font-medium">Pack Starter</div>
+          <div class="mt-4 text-3xl font-extrabold">7€</div>
+          <div class="mt-2 text-sm">3 à 6 photos</div>
+        </div>
+        <div class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+          <div class="text-sm font-medium">Pack Fidèle</div>
+          <div class="mt-4 text-3xl font-extrabold">15€</div>
+          <div class="mt-2 text-sm">6 à 10 photos (3 à 6 personnes)</div>
+        </div>
+        <div class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+          <div class="text-sm font-medium">Pack Mise en Avant Serveur</div>
+          <div class="mt-4 text-3xl font-extrabold">20€</div>
+          <div class="mt-2 text-sm">
+            10 à 20 photos • Scènes RP • Mise en valeur d’un projet
+          </div>
+        </div>
+        <div
+          class="p-6 rounded-xl border border-gray-200 bg-white shadow-sm lg:col-span-2"
+        >
+          <div class="text-sm font-medium">Formule VIP Mensuelle</div>
+          <div class="mt-4 text-3xl font-extrabold">25€/mois</div>
+          <div class="mt-2 text-sm">
+            Jusqu’à 3 shootings par semaine • Priorité sur les commandes
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réservations -->
+    <section id="reservation" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold">🛒 Réservations</h2>
+      <p class="mt-2 text-gray-700">
+        Choisissez un service et effectuez votre paiement directement via
+        PayPal.
+      </p>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="p-6 bg-white rounded-xl shadow-md border border-gray-200">
+          <h3 class="text-xl font-bold">🎨 Retexture / Reskin</h3>
+          <p class="mt-2">Personnalisation sur devis.</p>
+          <a
+            href="https://paypal.me/LcsStudio"
+            target="_blank"
+            class="mt-4 inline-block px-5 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700"
+            >Réserver via PayPal</a
+          >
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-md border border-gray-200">
+          <h3 class="text-xl font-bold">📸 Shooting Photo</h3>
+          <ul class="mt-2 text-sm space-y-2">
+            <li>Shooting Photo (3 à 7 photos) → 5€</li>
+            <li>Pack Starter (3 à 6 photos) → 7€</li>
+            <li>Pack Fidèle (6 à 10 photos, 3-6 pers.) → 15€</li>
+            <li>Pack Mise en Avant Serveur (10 à 20 photos) → 20€</li>
+            <li>Formule VIP Mensuelle (3 shootings/sem.) → 25€/mois</li>
+          </ul>
+          <a
+            href="https://paypal.me/LcsStudio"
+            target="_blank"
+            class="mt-4 inline-block px-5 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700"
+            >Réserver via PayPal</a
+          >
+        </div>
+      </div>
+
+      <!-- Formulaire de contact -->
+      <div
+        class="mt-12 p-6 bg-white rounded-xl shadow-md border border-gray-200"
+      >
+        <h3 class="text-xl font-bold">📩 Formulaire de réservation</h3>
+        <form
+          action="mailto:contact@lcsstudio.fr"
+          method="post"
+          enctype="text/plain"
+          class="mt-4 space-y-4"
+        >
+          <input
+            type="text"
+            name="pseudo"
+            placeholder="Votre pseudo Discord"
+            class="w-full p-3 border rounded-lg"
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Votre email"
+            class="w-full p-3 border rounded-lg"
+          />
+          <select name="pack" class="w-full p-3 border rounded-lg">
+            <option value="">Choisir un pack</option>
+            <option value="Retexture">Retexture</option>
+            <option value="Shooting Photo">Shooting Photo (5€)</option>
+            <option value="Pack Starter">Pack Starter (7€)</option>
+            <option value="Pack Fidèle">Pack Fidèle (15€)</option>
+            <option value="Pack Mise en Avant Serveur">
+              Pack Mise en Avant (20€)
+            </option>
+            <option value="Formule VIP">Formule VIP (25€/mois)</option>
+          </select>
+          <textarea
+            name="details"
+            rows="4"
+            placeholder="Décrivez votre projet..."
+            class="w-full p-3 border rounded-lg"
+          ></textarea>
+          <button
+            type="submit"
+            class="px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700"
+          >
+            Envoyer la demande
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Avis clients -->
+    <section id="avis" class="bg-gray-100 py-12">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold">💬 Témoignages de nos clients</h2>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-xl shadow">
+            <p class="italic">“Super qualité de photo et rapidité !”</p>
+            <span class="block mt-3 text-sm font-semibold">– Client RP</span>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow">
+            <p class="italic">
+              “La retouche est magnifique, ça donne vie à mon personnage.”
+            </p>
+            <span class="block mt-3 text-sm font-semibold">– Joueur FiveM</span>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow">
+            <p class="italic">“Excellent service client, très à l’écoute.”</p>
+            <span class="block mt-3 text-sm font-semibold"
+              >– Créateur de serveur</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CGV -->
+    <section id="cgv" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold">📑 Conditions Générales de Vente (CGV)</h2>
+      <div class="mt-6 space-y-4 text-sm leading-relaxed">
+        <p>
+          <strong>Article 1 – Objet :</strong> Les présentes conditions
+          régissent les ventes de prestations proposées par LCS Studio
+          (shootings photos, retextures, créations graphiques).
+        </p>
+        <p>
+          <strong>Article 2 – Tarifs :</strong> Les prix indiqués sont exprimés
+          en euros et peuvent être modifiés à tout moment. Les commandes
+          validées avant modification conservent le tarif affiché.
+        </p>
+        <p>
+          <strong>Article 3 – Paiement :</strong> Le paiement se fait via PayPal
+          (paypal.me/LcsStudio) avant toute réalisation. Aucun remboursement ne
+          sera effectué après la prestation.
+        </p>
+        <p>
+          <strong>Article 4 – Livraison :</strong> Les prestations sont livrées
+          par voie numérique (Discord, mail). Les délais peuvent varier selon la
+          demande et la charge de travail.
+        </p>
+        <p>
+          <strong>Article 5 – Rétractation :</strong> Conformément à l’article
+          L221-28 du Code de la consommation, aucun droit de rétractation n’est
+          applicable après l’exécution du service numérique.
+        </p>
+        <p>
+          <strong>Article 6 – Responsabilité :</strong> LCS Studio n’est pas
+          responsable de l’utilisation faite des images une fois livrées par le
+          client.
+        </p>
+        <p>
+          <strong>Article 7 – Propriété intellectuelle :</strong> Les créations
+          restent la propriété de LCS Studio. Toute reproduction ou diffusion
+          sans accord est interdite.
+        </p>
+        <p>
+          <strong>Article 8 – Loi applicable :</strong> Les présentes CGV sont
+          soumises au droit français. Tout litige sera porté devant les
+          juridictions compétentes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black text-white py-10">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between"
+      >
+        <p>© 2025 LCS Studio. Tous droits réservés.</p>
+        <div class="flex gap-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-indigo-400">Discord</a>
+          <a href="#" class="hover:text-indigo-400">Instagram</a>
+          <a href="mailto:contact@lcsstudio.fr" class="hover:text-indigo-400"
+            >Email</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
